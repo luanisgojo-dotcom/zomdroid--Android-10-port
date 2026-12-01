@@ -1,7 +1,8 @@
-name: Android CI
-on:
-  push:
-    branches: [ main, master ]
+
+          - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
   pull_request:
     branches: [ main, master ]
   workflow_dispatch: {}
